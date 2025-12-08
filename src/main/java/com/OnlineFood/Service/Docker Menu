@@ -1,0 +1,15 @@
+# Use OpenJDK base image
+FROM openjdk:17-jdk-slim
+ 
+# Set working directory
+WORKDIR /app
+ 
+# Copy target jar file
+COPY target/MenuServ-0.0.1-SNAPSHOT.jar MenuServ.jar
+ 
+# Expose port
+EXPOSE 2606
+
+ 
+# Run the jar file
+ENTRYPOINT ["java", "-jar", "orderservice.jar"]
