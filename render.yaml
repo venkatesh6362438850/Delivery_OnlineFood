@@ -1,11 +1,13 @@
 content:services:
  
-	- type: web
-	   name: UserServ
-	   env: docker
-	   repo: https://github.com/venkatesh6362438850/Delivery_OnlineFood.git
-	   rootDir: UserServ
-	   plan: free
+	services:
+  - type: web
+    name: UserServ
+    env: docker
+    repo: https://github.com/venkatesh6362438850/Delivery_OnlineFood.git
+    rootDir: UserServ
+    plan: free
+
 
 	 - type: web
 	   name: RestaurantServ
