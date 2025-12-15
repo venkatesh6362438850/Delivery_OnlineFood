@@ -33,5 +33,3 @@ services:
     repo: https://github.com/venkatesh6362438850/Delivery_OnlineFood.git
     rootDir: Notificationservice
     plan: free
-
-	
